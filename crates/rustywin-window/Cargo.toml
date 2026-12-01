@@ -1,0 +1,11 @@
+[package]
+name = "rustywin-window"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Native window configuration for RustyWin"
+
+[dependencies]
+winit.workspace = true
+png.workspace = true

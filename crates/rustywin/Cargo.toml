@@ -1,0 +1,17 @@
+[package]
+name = "rustywin"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "A Rust-first application development library"
+license.workspace = true
+
+[dependencies]
+rustywin-core = { path = "../rustywin-core" }
+rustywin-events = { path = "../rustywin-events" }
+rustywin-runtime = { path = "../rustywin-runtime" }
+rustywin-window = { path = "../rustywin-window" }
+rustywin-ui = { path = "../rustywin-ui" }
+
+[lib]
+path = "src/lib.rs"

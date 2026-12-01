@@ -1,0 +1,15 @@
+[workspace]
+members = ["crates/*", "tools/rustywin-cli", "examples/*", "mytest"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.85"
+
+[workspace.dependencies]
+winit = "0.30.13"
+png = "0.18.1"
+softbuffer = "0.4.8"
+font8x8 = "0.3.1"

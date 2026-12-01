@@ -1,0 +1,7 @@
+[package]
+name = "rustywin-animation"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Animation and transitions for RustyWin"

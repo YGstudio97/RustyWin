@@ -1,0 +1,15 @@
+[package]
+name = "rustywin-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Command-line information and diagnostics for RustyWin"
+autobins = false
+
+[[bin]]
+name = "rustywin"
+path = "src/main.rs"
+
+[dev-dependencies]
+rustywin = { path = "../../crates/rustywin" }
